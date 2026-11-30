@@ -1,0 +1,22 @@
+# Environment variables and secrets (never commit API keys)
+.env
+.env.*
+*.pem
+*.key
+
+# Python virtual environments, builds, and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Test, linter, and editor temporary files
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
+*.log

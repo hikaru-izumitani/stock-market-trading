@@ -1,0 +1,22 @@
+[project]
+name = "stock-market-trading"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Hikaru Izumitani", email = "251102094+hikaru-izumitani@users.noreply.github.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "alpaca-py>=0.45.0",
+    "pandas>=3.1.1",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+stock-market-trading = "stock_market_trading:main"
+
+[build-system]
+requires = ["uv_build>=0.12.6,<0.13.0"]
+build-backend = "uv_build"
