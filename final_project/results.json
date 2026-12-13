@@ -1,0 +1,764 @@
+{
+  "generated_at": "2026-12-13T02:13:01-07:00",
+  "data_source": "Alpaca Market Data API, daily bars, IEX feed, split/dividend adjusted",
+  "strategies": {
+    "mean_reversion": "20-day SMA, buy 2% below / sell 2% above",
+    "sma_crossover": "20-day SMA crossing the 50-day SMA",
+    "lightgbm": "LightGBM classifier on 8 price features, pooled over tickers, walk-forward retrained every 20 days, buy if P(up) > 0.53 / sell if < 0.47"
+  },
+  "most_profitable": {
+    "ticker": "TSLA",
+    "strategy": "mean_reversion",
+    "profit": 347.03,
+    "returns_pct": 81.36
+  },
+  "best_percentage_return": {
+    "ticker": "TSLA",
+    "strategy": "mean_reversion",
+    "profit": 347.03,
+    "returns_pct": 81.36
+  },
+  "last_day_signals": [
+    {
+      "ticker": "AAPL",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "AAPL",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "MSFT",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "MSFT",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "NVDA",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "TSLA",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "JPM",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "JPM",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "XOM",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "XOM",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "JNJ",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "JNJ",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "PG",
+      "strategy": "lightgbm",
+      "action": "sell"
+    },
+    {
+      "ticker": "KO",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "KO",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "WMT",
+      "strategy": "mean_reversion",
+      "action": "buy"
+    },
+    {
+      "ticker": "WMT",
+      "strategy": "lightgbm",
+      "action": "buy"
+    },
+    {
+      "ticker": "SPCX",
+      "strategy": "mean_reversion",
+      "action": "sell"
+    }
+  ],
+  "paper_orders": [
+    {
+      "ticker": "AAPL",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "59200be4-6aa9-4732-8499-fa8f26536cbb",
+      "strategy": "mean_reversion"
+    },
+    {
+      "ticker": "MSFT",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "e5f71889-717e-4d8b-b7e2-e692b353a9d4",
+      "strategy": "lightgbm"
+    },
+    {
+      "ticker": "NVDA",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "d634d04d-f159-4d04-ba4f-3b454a8a7ffe",
+      "strategy": "mean_reversion"
+    },
+    {
+      "ticker": "TSLA",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "24d1cbc3-6bbd-4e6c-aa3c-e5b4444ba3c1",
+      "strategy": "mean_reversion"
+    },
+    {
+      "ticker": "JPM",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "6c111218-c7fd-4dab-9b8d-9e2259ba1d06",
+      "strategy": "mean_reversion"
+    },
+    {
+      "ticker": "XOM",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "d165b244-6423-4340-86fb-6705cfb33f7e",
+      "strategy": "mean_reversion"
+    },
+    {
+      "ticker": "KO",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "e98103f2-c2cf-4c2c-bd27-044d97d7be5f",
+      "strategy": "lightgbm"
+    },
+    {
+      "ticker": "WMT",
+      "side": "buy",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "56d40f39-50d1-4a14-91a4-30e0a3eeb049",
+      "strategy": "mean_reversion"
+    },
+    {
+      "ticker": "SPCX",
+      "side": "sell",
+      "qty": 1,
+      "status": "accepted",
+      "order_id": "c2856e98-eb30-44c4-8ed7-954a8d2baecb",
+      "strategy": "mean_reversion"
+    }
+  ],
+  "data_range": {
+    "AAPL": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "MSFT": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "NVDA": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "TSLA": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "JPM": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "XOM": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "JNJ": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "PG": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "KO": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "WMT": {
+      "first": "2024-12-16",
+      "last": "2026-12-11",
+      "rows": 499
+    },
+    "SPCX": {
+      "first": "2026-06-12",
+      "last": "2026-12-11",
+      "rows": 127
+    },
+    "ANT": {
+      "first": "2026-11-19",
+      "last": "2026-12-11",
+      "rows": 16
+    }
+  },
+  "ml_model": {
+    "out_of_sample_predictions": 2067,
+    "accuracy": 0.5085,
+    "baseline_accuracy": 0.5138,
+    "feature_importance_gain": {
+      "ret_1": 0.1411,
+      "ret_5": 0.1411,
+      "ret_10": 0.132,
+      "dist_sma_50": 0.1273,
+      "volatility_20": 0.1189,
+      "rsi_14": 0.1171,
+      "ret_20": 0.1164,
+      "dist_sma_20": 0.1059
+    }
+  },
+  "results": {
+    "AAPL": {
+      "mean_reversion": {
+        "profit": 106.09,
+        "realized_profit": 108.93,
+        "unrealized_profit": -2.84,
+        "returns_pct": 44.98,
+        "num_trades": 27,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-10",
+          "action": "buy",
+          "price": 341.34
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": -4.17,
+        "realized_profit": -11.59,
+        "unrealized_profit": 7.42,
+        "returns_pct": -1.78,
+        "num_trades": 13,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-09-15",
+          "action": "buy",
+          "price": 331.08
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": 32.15,
+        "realized_profit": 32.15,
+        "unrealized_profit": 0.0,
+        "returns_pct": 12.21,
+        "num_trades": 62,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-11",
+          "action": "buy",
+          "price": 338.5
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "MSFT": {
+      "mean_reversion": {
+        "profit": -132.7,
+        "realized_profit": -67.34,
+        "unrealized_profit": -65.36,
+        "returns_pct": -30.21,
+        "num_trades": 20,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-17",
+          "action": "buy",
+          "price": 505.09
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": -47.54,
+        "realized_profit": -103.96,
+        "unrealized_profit": 56.42,
+        "returns_pct": -11.12,
+        "num_trades": 8,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-11-24",
+          "action": "sell",
+          "price": 496.15
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": -3.31,
+        "realized_profit": 42.3,
+        "unrealized_profit": -45.61,
+        "returns_pct": -0.85,
+        "num_trades": 61,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-20",
+          "action": "buy",
+          "price": 485.34
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "NVDA": {
+      "mean_reversion": {
+        "profit": 65.47,
+        "realized_profit": 159.22,
+        "unrealized_profit": -93.75,
+        "returns_pct": 49.22,
+        "num_trades": 31,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-10-14",
+          "action": "buy",
+          "price": 221.14
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": 34.92,
+        "realized_profit": -42.12,
+        "unrealized_profit": 77.04,
+        "returns_pct": 25.91,
+        "num_trades": 12,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-10-30",
+          "action": "sell",
+          "price": 204.43
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": -67.88,
+        "realized_profit": 43.33,
+        "unrealized_profit": -111.21,
+        "returns_pct": -38.46,
+        "num_trades": 35,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-10-05",
+          "action": "buy",
+          "price": 238.6
+        },
+        "last_day_signal": null
+      }
+    },
+    "TSLA": {
+      "mean_reversion": {
+        "profit": 347.03,
+        "realized_profit": 366.0,
+        "unrealized_profit": -18.97,
+        "returns_pct": 81.36,
+        "num_trades": 34,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-07",
+          "action": "buy",
+          "price": 368.07
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": -112.75,
+        "realized_profit": -96.36,
+        "unrealized_profit": -16.38,
+        "returns_pct": -40.95,
+        "num_trades": 9,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-09-11",
+          "action": "buy",
+          "price": 365.49
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": 17.32,
+        "realized_profit": 78.83,
+        "unrealized_profit": -61.51,
+        "returns_pct": 4.3,
+        "num_trades": 51,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-04",
+          "action": "buy",
+          "price": 410.61
+        },
+        "last_day_signal": null
+      }
+    },
+    "JPM": {
+      "mean_reversion": {
+        "profit": 4.22,
+        "realized_profit": 31.15,
+        "unrealized_profit": -26.93,
+        "returns_pct": 1.73,
+        "num_trades": 20,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-17",
+          "action": "buy",
+          "price": 329.87
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": -5.2,
+        "realized_profit": -22.63,
+        "unrealized_profit": 17.43,
+        "returns_pct": -2.39,
+        "num_trades": 11,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-11-19",
+          "action": "sell",
+          "price": 320.37
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": -69.79,
+        "realized_profit": -42.86,
+        "unrealized_profit": -26.93,
+        "returns_pct": -23.6,
+        "num_trades": 53,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-17",
+          "action": "buy",
+          "price": 329.87
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "XOM": {
+      "mean_reversion": {
+        "profit": 14.62,
+        "realized_profit": 30.49,
+        "unrealized_profit": -15.87,
+        "returns_pct": 13.95,
+        "num_trades": 22,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-04",
+          "action": "buy",
+          "price": 168.4
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": 6.43,
+        "realized_profit": 0.79,
+        "unrealized_profit": 5.64,
+        "returns_pct": 6.44,
+        "num_trades": 9,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-11-25",
+          "action": "sell",
+          "price": 158.17
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": -28.19,
+        "realized_profit": -13.5,
+        "unrealized_profit": -14.69,
+        "returns_pct": -18.84,
+        "num_trades": 53,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-17",
+          "action": "buy",
+          "price": 167.22
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "JNJ": {
+      "mean_reversion": {
+        "profit": -92.53,
+        "realized_profit": -85.14,
+        "unrealized_profit": -7.39,
+        "returns_pct": -65.9,
+        "num_trades": 12,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-19",
+          "action": "buy",
+          "price": 265.9
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": 52.45,
+        "realized_profit": 73.32,
+        "unrealized_profit": -20.87,
+        "returns_pct": 36.82,
+        "num_trades": 6,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-11-10",
+          "action": "buy",
+          "price": 279.38
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": 14.94,
+        "realized_profit": 20.76,
+        "unrealized_profit": -5.82,
+        "returns_pct": 6.11,
+        "num_trades": 43,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-03",
+          "action": "buy",
+          "price": 264.33
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "PG": {
+      "mean_reversion": {
+        "profit": 42.43,
+        "realized_profit": 65.89,
+        "unrealized_profit": -23.46,
+        "returns_pct": 28.07,
+        "num_trades": 20,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-10-08",
+          "action": "sell",
+          "price": 149.6
+        },
+        "last_day_signal": null
+      },
+      "sma_crossover": {
+        "profit": -3.84,
+        "realized_profit": -31.62,
+        "unrealized_profit": 27.78,
+        "returns_pct": -2.46,
+        "num_trades": 12,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-09-25",
+          "action": "buy",
+          "price": 145.28
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": -8.74,
+        "realized_profit": -9.4,
+        "unrealized_profit": 0.66,
+        "returns_pct": -5.34,
+        "num_trades": 48,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-12-10",
+          "action": "sell",
+          "price": 173.72
+        },
+        "last_day_signal": "sell"
+      }
+    },
+    "KO": {
+      "mean_reversion": {
+        "profit": -1.33,
+        "realized_profit": -1.48,
+        "unrealized_profit": 0.15,
+        "returns_pct": -2.2,
+        "num_trades": 14,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-01",
+          "action": "buy",
+          "price": 94.01
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": -9.0,
+        "realized_profit": -9.82,
+        "unrealized_profit": 0.82,
+        "returns_pct": -13.24,
+        "num_trades": 12,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-10-16",
+          "action": "buy",
+          "price": 93.34
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": 1.37,
+        "realized_profit": 2.37,
+        "unrealized_profit": -1.0,
+        "returns_pct": 1.72,
+        "num_trades": 51,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-10",
+          "action": "buy",
+          "price": 95.16
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "WMT": {
+      "mean_reversion": {
+        "profit": 36.14,
+        "realized_profit": 36.37,
+        "unrealized_profit": -0.23,
+        "returns_pct": 39.22,
+        "num_trades": 24,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-10",
+          "action": "buy",
+          "price": 124.38
+        },
+        "last_day_signal": "buy"
+      },
+      "sma_crossover": {
+        "profit": -33.47,
+        "realized_profit": -40.01,
+        "unrealized_profit": 6.54,
+        "returns_pct": -39.94,
+        "num_trades": 10,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-10-15",
+          "action": "buy",
+          "price": 117.61
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": 26.03,
+        "realized_profit": 28.25,
+        "unrealized_profit": -2.22,
+        "returns_pct": 20.52,
+        "num_trades": 53,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-02",
+          "action": "buy",
+          "price": 126.37
+        },
+        "last_day_signal": "buy"
+      }
+    },
+    "SPCX": {
+      "mean_reversion": {
+        "profit": 58.44,
+        "realized_profit": 64.03,
+        "unrealized_profit": -5.59,
+        "returns_pct": 41.97,
+        "num_trades": 12,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-12-10",
+          "action": "sell",
+          "price": 139.21
+        },
+        "last_day_signal": "sell"
+      },
+      "sma_crossover": {
+        "profit": -15.29,
+        "realized_profit": -6.36,
+        "unrealized_profit": -8.93,
+        "returns_pct": -10.75,
+        "num_trades": 2,
+        "final_position": "short",
+        "last_trade": {
+          "date": "2026-11-04",
+          "action": "sell",
+          "price": 135.87
+        },
+        "last_day_signal": null
+      },
+      "lightgbm": {
+        "profit": 5.91,
+        "realized_profit": -6.87,
+        "unrealized_profit": 12.78,
+        "returns_pct": 4.38,
+        "num_trades": 27,
+        "final_position": "long",
+        "last_trade": {
+          "date": "2026-12-04",
+          "action": "buy",
+          "price": 132.03
+        },
+        "last_day_signal": null
+      }
+    },
+    "ANT": {
+      "mean_reversion": {
+        "skipped": true,
+        "reason": "needs 20 days of data, only 16 available"
+      },
+      "sma_crossover": {
+        "skipped": true,
+        "reason": "needs 51 days of data, only 16 available"
+      },
+      "lightgbm": {
+        "skipped": true,
+        "reason": "needs 51 days of data, only 16 available"
+      }
+    }
+  }
+}
