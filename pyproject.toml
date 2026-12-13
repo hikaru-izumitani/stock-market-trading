@@ -9,14 +9,14 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "alpaca-py>=0.45.0",
+    "lightgbm>=4.7.0",
+    "numpy>=2.5.5",
     "pandas>=3.1.1",
     "python-dotenv>=1.2.4",
     "requests>=2.34.2",
+    "scikit-learn>=1.10.0",
 ]
 
-[project.scripts]
-stock-market-trading = "stock_market_trading:main"
-
-[build-system]
-requires = ["uv_build>=0.12.6,<0.13.0"]
-build-backend = "uv_build"
+[tool.uv]
+# Run final_project/final_project.py as a script; do not build a package.
+package = false

@@ -1,0 +1,44 @@
+uv run python final_project/final_project.py
+=== Run started 2026-12-13 02:13:01 MST ===
+[data] AAPL: 499 rows (+0 new)
+[data] MSFT: 499 rows (+0 new)
+[data] NVDA: 499 rows (+0 new)
+[data] TSLA: 499 rows (+0 new)
+[data] JPM: 499 rows (+0 new)
+[data] XOM: 499 rows (+0 new)
+[data] JNJ: 499 rows (+0 new)
+[data] PG: 499 rows (+0 new)
+[data] KO: 499 rows (+0 new)
+[data] WMT: 499 rows (+0 new)
+[data] SPCX: 127 rows (+0 new)
+[data] ANT: 16 rows (+0 new)
+You should buy AAPL today (mean_reversion).
+You should buy AAPL today (lightgbm).
+You should buy MSFT today (mean_reversion).
+You should buy MSFT today (lightgbm).
+You should buy NVDA today (mean_reversion).
+You should buy TSLA today (mean_reversion).
+You should buy JPM today (mean_reversion).
+You should buy JPM today (lightgbm).
+You should buy XOM today (mean_reversion).
+You should buy XOM today (lightgbm).
+You should buy JNJ today (mean_reversion).
+You should buy JNJ today (lightgbm).
+You should sell PG today (lightgbm).
+You should buy KO today (mean_reversion).
+You should buy KO today (lightgbm).
+You should buy WMT today (mean_reversion).
+You should buy WMT today (lightgbm).
+You should sell SPCX today (mean_reversion).
+[order] {'ticker': 'AAPL', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': '59200be4-6aa9-4732-8499-fa8f26536cbb', 'strategy': 'mean_reversion'}
+[order] {'ticker': 'MSFT', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': 'e5f71889-717e-4d8b-b7e2-e692b353a9d4', 'strategy': 'lightgbm'}
+[order] {'ticker': 'NVDA', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': 'd634d04d-f159-4d04-ba4f-3b454a8a7ffe', 'strategy': 'mean_reversion'}
+[order] {'ticker': 'TSLA', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': '24d1cbc3-6bbd-4e6c-aa3c-e5b4444ba3c1', 'strategy': 'mean_reversion'}
+[order] {'ticker': 'JPM', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': '6c111218-c7fd-4dab-9b8d-9e2259ba1d06', 'strategy': 'mean_reversion'}
+[order] {'ticker': 'XOM', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': 'd165b244-6423-4340-86fb-6705cfb33f7e', 'strategy': 'mean_reversion'}
+[order] {'ticker': 'KO', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': 'e98103f2-c2cf-4c2c-bd27-044d97d7be5f', 'strategy': 'lightgbm'}
+[order] {'ticker': 'WMT', 'side': 'buy', 'qty': 1, 'status': 'accepted', 'order_id': '56d40f39-50d1-4a14-91a4-30e0a3eeb049', 'strategy': 'mean_reversion'}
+[order] {'ticker': 'SPCX', 'side': 'sell', 'qty': 1, 'status': 'accepted', 'order_id': 'c2856e98-eb30-44c4-8ed7-954a8d2baecb', 'strategy': 'mean_reversion'}
+Most profit: TSLA with mean_reversion ($347.03, 81.36%)
+Results saved to /Users/hikaruizumitani/Documents/3_大学/3_USU/Fall2026/DATA 5510 Advanced Python Programming for Data Analytics/final-project/stock-market-trading/final_project/results.json
+(stock-market-trading) hikaruizumitani@HikarunoMacBook-Air-2 stock-market-trading % 
