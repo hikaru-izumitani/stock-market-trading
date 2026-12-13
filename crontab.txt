@@ -1,0 +1,1 @@
+0 9 * * 1-5 cd /home/ubuntu/stock-market-trading && .venv/bin/python final_project/final_project.py >> /home/ubuntu/cron.log 2>&1
